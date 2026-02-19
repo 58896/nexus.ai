@@ -1,0 +1,154 @@
+{
+  "nav": {
+    "solutions": "Solutions",
+    "about": "About",
+    "caseStudies": "Case Studies",
+    "blog": "Blog",
+    "contact": "Contact",
+    "getDemo": "Get Demo",
+    "lang": "AR"
+  },
+  "hero": {
+    "badge": "Powered by Advanced AI",
+    "headline1": "The Future of",
+    "headline2": "Enterprise AI",
+    "headline3": "Automation",
+    "subtext": "NexusAI transforms how enterprises operate — automating complex workflows, reducing costs by 70%, and scaling intelligence across every department.",
+    "cta1": "Get a Free Demo",
+    "cta2": "Watch How It Works",
+    "stat1": "70%",
+    "stat1Label": "Cost Reduction",
+    "stat2": "10x",
+    "stat2Label": "Faster Operations",
+    "stat3": "99.9%",
+    "stat3Label": "Uptime SLA"
+  },
+  "trusted": {
+    "title": "Trusted by Industry Leaders"
+  },
+  "features": {
+    "title": "Built for Enterprise Scale",
+    "subtitle": "Everything you need to deploy AI across your entire organization — from day one.",
+    "items": [
+      {
+        "title": "Intelligent Automation",
+        "desc": "Deploy AI agents that handle complex multi-step workflows with human-level reasoning and precision."
+      },
+      {
+        "title": "Real-Time Analytics",
+        "desc": "Get instant insights from your data with AI-powered dashboards and predictive intelligence."
+      },
+      {
+        "title": "Seamless Integration",
+        "desc": "Connect with 500+ enterprise systems through our pre-built connectors and open API platform."
+      },
+      {
+        "title": "Enterprise Security",
+        "desc": "Bank-grade encryption, SOC 2 Type II compliant, with full audit trails and access controls."
+      },
+      {
+        "title": "Custom AI Models",
+        "desc": "Fine-tune AI models on your proprietary data for unmatched accuracy in your domain."
+      },
+      {
+        "title": "24/7 AI Support",
+        "desc": "Our AI never sleeps — automatically resolving issues and escalating when human judgment is needed."
+      }
+    ]
+  },
+  "demo": {
+    "title": "See NexusAI in Action",
+    "subtitle": "Watch our AI platform process thousands of decisions in real-time across your enterprise.",
+    "metric1": "Decisions/sec",
+    "metric2": "Accuracy",
+    "metric3": "Cost Saved",
+    "metric4": "Processes Live"
+  },
+  "caseStudy": {
+    "tag": "Case Study",
+    "title": "How GlobalRetail Cut Costs by 68% with NexusAI",
+    "desc": "GlobalRetail deployed NexusAI across 2,400 locations, automating inventory management, customer service, and supply chain operations — saving $42M annually.",
+    "result1": "$42M",
+    "result1Label": "Annual Savings",
+    "result2": "68%",
+    "result2Label": "Cost Reduction",
+    "result3": "2,400",
+    "result3Label": "Locations Deployed",
+    "cta": "Read Full Case Study"
+  },
+  "cta": {
+    "title": "Ready to Transform Your Enterprise?",
+    "subtitle": "Join 500+ enterprise companies already using NexusAI to automate operations and drive growth.",
+    "cta1": "Schedule a Demo",
+    "cta2": "Talk to Sales"
+  },
+  "footer": {
+    "desc": "The enterprise AI platform that transforms how companies operate at scale.",
+    "product": "Product",
+    "company": "Company",
+    "legal": "Legal",
+    "solutions": "Solutions",
+    "pricing": "Pricing",
+    "docs": "Documentation",
+    "api": "API Reference",
+    "about": "About Us",
+    "careers": "Careers",
+    "blog": "Blog",
+    "press": "Press",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "security": "Security",
+    "copyright": "© 2024 NexusAI, Inc. All rights reserved."
+  },
+  "contact": {
+    "title": "Get in Touch",
+    "subtitle": "Ready to see what NexusAI can do for your enterprise? Our team is ready to help.",
+    "name": "Full Name",
+    "namePlaceholder": "John Smith",
+    "email": "Work Email",
+    "emailPlaceholder": "john@company.com",
+    "company": "Company",
+    "companyPlaceholder": "Company Name",
+    "message": "Message",
+    "messagePlaceholder": "Tell us about your use case...",
+    "submit": "Send Message",
+    "sending": "Sending...",
+    "success": "Message sent! We'll be in touch within 24 hours.",
+    "errors": {
+      "nameMin": "Name must be at least 2 characters",
+      "emailInvalid": "Please enter a valid email",
+      "companyMin": "Company name required",
+      "messageMin": "Message must be at least 10 characters"
+    }
+  },
+  "about": {
+    "badge": "Our Story",
+    "title": "We're Building the AI-Powered Enterprise of Tomorrow",
+    "subtitle": "Founded in 2020, NexusAI is on a mission to make advanced AI accessible to every enterprise — not just the tech giants.",
+    "mission": "Our Mission",
+    "missionText": "To democratize enterprise AI so every organization can harness the power of intelligent automation to compete and thrive in the digital age.",
+    "founded": "Founded",
+    "foundedYear": "2020",
+    "employees": "Employees",
+    "employeesCount": "500+",
+    "customers": "Customers",
+    "customersCount": "500+",
+    "funding": "Funding Raised",
+    "fundingAmount": "$120M"
+  },
+  "solutions": {
+    "badge": "Solutions",
+    "title": "AI Solutions for Every Enterprise Challenge",
+    "subtitle": "From customer service to supply chain, NexusAI delivers purpose-built AI for your industry."
+  },
+  "caseStudies": {
+    "badge": "Case Studies",
+    "title": "Real Results from Real Enterprises",
+    "subtitle": "See how leading companies are transforming their operations with NexusAI."
+  },
+  "blog": {
+    "badge": "Blog",
+    "title": "Insights from the AI Frontier",
+    "subtitle": "Thought leadership, product updates, and expert guides from the NexusAI team."
+  }
+}
